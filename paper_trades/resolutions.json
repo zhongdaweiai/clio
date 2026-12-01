@@ -43750,5 +43750,789 @@
     "status": "unknown",
     "outcome": null,
     "question": "Will Puma Shen win the next Taipei Mayor election?"
+  },
+  "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7::2026-10-02": {
+    "market_id": "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7",
+    "scan_date": "2026-10-02",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will San Diego Padres win the 2026 National League Championship Series?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-02": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-02",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7::2026-10-03": {
+    "market_id": "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7",
+    "scan_date": "2026-10-03",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will San Diego Padres win the 2026 National League Championship Series?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-03": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-03",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7::2026-10-04": {
+    "market_id": "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7",
+    "scan_date": "2026-10-04",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will San Diego Padres win the 2026 National League Championship Series?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-04": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-04",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7::2026-10-05": {
+    "market_id": "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7",
+    "scan_date": "2026-10-05",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will San Diego Padres win the 2026 National League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-05": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-05",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-05": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-05",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099::2026-10-05": {
+    "market_id": "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099",
+    "scan_date": "2026-10-05",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Tampa Bay Rays win the 2026 American League Championship Series?"
+  },
+  "0xab90696ba3ff2f69411e06698fee81c6ecd2bedb717d789d3731dc9175cb5423::2026-10-05": {
+    "market_id": "0xab90696ba3ff2f69411e06698fee81c6ecd2bedb717d789d3731dc9175cb5423",
+    "scan_date": "2026-10-05",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Milwaukee Brewers win the 2026 National League Championship Series?"
+  },
+  "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7::2026-10-06": {
+    "market_id": "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7",
+    "scan_date": "2026-10-06",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will San Diego Padres win the 2026 National League Championship Series?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-06": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-06",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-06": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-06",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xab90696ba3ff2f69411e06698fee81c6ecd2bedb717d789d3731dc9175cb5423::2026-10-06": {
+    "market_id": "0xab90696ba3ff2f69411e06698fee81c6ecd2bedb717d789d3731dc9175cb5423",
+    "scan_date": "2026-10-06",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Milwaukee Brewers win the 2026 National League Championship Series?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-07": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-07",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7::2026-10-07": {
+    "market_id": "0xe0eb9393e2a961d6acf62d5cb2e99475cb950d481557dd7e6f6b2753a7e6eff7",
+    "scan_date": "2026-10-07",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will San Diego Padres win the 2026 National League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-07": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-07",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xab90696ba3ff2f69411e06698fee81c6ecd2bedb717d789d3731dc9175cb5423::2026-10-07": {
+    "market_id": "0xab90696ba3ff2f69411e06698fee81c6ecd2bedb717d789d3731dc9175cb5423",
+    "scan_date": "2026-10-07",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Milwaukee Brewers win the 2026 National League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-08": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-08",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-08": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-08",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099::2026-10-08": {
+    "market_id": "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099",
+    "scan_date": "2026-10-08",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Tampa Bay Rays win the 2026 American League Championship Series?"
+  },
+  "0xab90696ba3ff2f69411e06698fee81c6ecd2bedb717d789d3731dc9175cb5423::2026-10-08": {
+    "market_id": "0xab90696ba3ff2f69411e06698fee81c6ecd2bedb717d789d3731dc9175cb5423",
+    "scan_date": "2026-10-08",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Milwaukee Brewers win the 2026 National League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-09": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-09",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-09": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-09",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099::2026-10-09": {
+    "market_id": "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099",
+    "scan_date": "2026-10-09",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Tampa Bay Rays win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-10": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-10",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-10": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-10",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099::2026-10-10": {
+    "market_id": "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099",
+    "scan_date": "2026-10-10",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Tampa Bay Rays win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-11": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-11",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-11": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-11",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099::2026-10-11": {
+    "market_id": "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099",
+    "scan_date": "2026-10-11",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Tampa Bay Rays win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-12": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-12",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-12": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-12",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-13": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-13",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099::2026-10-13": {
+    "market_id": "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099",
+    "scan_date": "2026-10-13",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Tampa Bay Rays win the 2026 American League Championship Series?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-13": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-13",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-14": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-14",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-15": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-15",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-16": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-16",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099::2026-10-16": {
+    "market_id": "0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099",
+    "scan_date": "2026-10-16",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Tampa Bay Rays win the 2026 American League Championship Series?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-16": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-16",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-17": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-17",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-17": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-17",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-18": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-18",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-19": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-19",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438::2026-10-19": {
+    "market_id": "0x854c1dce2ddee55f390fcf11a1a8c7605058501a4c315030ffcdf9881ac4e438",
+    "scan_date": "2026-10-19",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Cleveland Guardians win the 2026 American League Championship Series?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-20": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-20",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-21": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-21",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-22": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-22",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-23": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-23",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-24": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-24",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-25": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-25",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-26": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-26",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-27": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-27",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-28": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-28",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x5ba72dca702ddf6ac8ce0b992b521dd3b080109e39a5f022827ffda3ac8a60f6::2026-10-28": {
+    "market_id": "0x5ba72dca702ddf6ac8ce0b992b521dd3b080109e39a5f022827ffda3ac8a60f6",
+    "scan_date": "2026-10-28",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Anthropic IPO by November 30, 2026?"
+  },
+  "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238::2026-10-28": {
+    "market_id": "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+    "scan_date": "2026-10-28",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia-Ukraine peace talks by November 30, 2026?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-29": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-29",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x5ba72dca702ddf6ac8ce0b992b521dd3b080109e39a5f022827ffda3ac8a60f6::2026-10-29": {
+    "market_id": "0x5ba72dca702ddf6ac8ce0b992b521dd3b080109e39a5f022827ffda3ac8a60f6",
+    "scan_date": "2026-10-29",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Anthropic IPO by November 30, 2026?"
+  },
+  "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238::2026-10-29": {
+    "market_id": "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+    "scan_date": "2026-10-29",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia-Ukraine peace talks by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-10-29": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-10-29",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-30": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-30",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238::2026-10-30": {
+    "market_id": "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+    "scan_date": "2026-10-30",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia-Ukraine peace talks by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-10-30": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-10-30",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-10-31": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-10-31",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x5ba72dca702ddf6ac8ce0b992b521dd3b080109e39a5f022827ffda3ac8a60f6::2026-10-31": {
+    "market_id": "0x5ba72dca702ddf6ac8ce0b992b521dd3b080109e39a5f022827ffda3ac8a60f6",
+    "scan_date": "2026-10-31",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Anthropic IPO by November 30, 2026?"
+  },
+  "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238::2026-10-31": {
+    "market_id": "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+    "scan_date": "2026-10-31",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia-Ukraine peace talks by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-10-31": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-10-31",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-11-01": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-01": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-08": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-08",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-09": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-09",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-11-10": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-11-10",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-10": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-10",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550::2026-11-11": {
+    "market_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+    "scan_date": "2026-11-11",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Strait of Hormuz traffic returns to normal by November 30?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-11": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-11",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-12": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-12",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-13": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-13",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-14": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-14",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-15": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-15",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-16": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-16",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x6368d1c0daed920fb7cb4444636b605e8b02d700dfdf70bba2758a7c0c4054cb::2026-11-17": {
+    "market_id": "0x6368d1c0daed920fb7cb4444636b605e8b02d700dfdf70bba2758a7c0c4054cb",
+    "scan_date": "2026-11-17",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Jensen Huang rejoin NVIDIA by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-17": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-17",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x6368d1c0daed920fb7cb4444636b605e8b02d700dfdf70bba2758a7c0c4054cb::2026-11-18": {
+    "market_id": "0x6368d1c0daed920fb7cb4444636b605e8b02d700dfdf70bba2758a7c0c4054cb",
+    "scan_date": "2026-11-18",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Jensen Huang rejoin NVIDIA by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-18": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-18",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-19": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-19",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-20": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-20",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-21": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-21",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-22": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-22",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-24": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-24",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x74ffa67463041114d94d56cbc2c06c78696327dd4c873e71229b2717d964f853::2026-11-24": {
+    "market_id": "0x74ffa67463041114d94d56cbc2c06c78696327dd4c873e71229b2717d964f853",
+    "scan_date": "2026-11-24",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Yokohama: Ryo Ono vs Lennon Roark Jones"
+  },
+  "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04::2026-11-25": {
+    "market_id": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+    "scan_date": "2026-11-25",
+    "end_date": "2026-12-01",
+    "status": "unknown",
+    "outcome": null,
+    "question": "US announces end of Iranian blockade by November 30, 2026?"
+  },
+  "0x74ffa67463041114d94d56cbc2c06c78696327dd4c873e71229b2717d964f853::2026-11-25": {
+    "market_id": "0x74ffa67463041114d94d56cbc2c06c78696327dd4c873e71229b2717d964f853",
+    "scan_date": "2026-11-25",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Yokohama: Ryo Ono vs Lennon Roark Jones"
+  },
+  "0x74ffa67463041114d94d56cbc2c06c78696327dd4c873e71229b2717d964f853::2026-11-26": {
+    "market_id": "0x74ffa67463041114d94d56cbc2c06c78696327dd4c873e71229b2717d964f853",
+    "scan_date": "2026-11-26",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Yokohama: Ryo Ono vs Lennon Roark Jones"
+  },
+  "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6::2026-11-27": {
+    "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
+    "scan_date": "2026-11-27",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?"
+  },
+  "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6::2026-11-28": {
+    "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
+    "scan_date": "2026-11-28",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?"
+  },
+  "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6::2026-11-29": {
+    "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
+    "scan_date": "2026-11-29",
+    "end_date": "2026-11-30",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?"
   }
 }
