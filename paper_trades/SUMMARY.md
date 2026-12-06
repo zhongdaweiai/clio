@@ -1,19 +1,19 @@
 # Clio Paper Trading — Live Forward Performance
 
-**As of:** 2026-12-05
+**As of:** 2026-12-06
 **Initial bankroll:** $100,000
 
 ## No resolved trades yet
 
-- **7330** signals issued so far across **219** daily scans
-- **1763** signals waiting for their markets to close
-- Earliest pending resolution: **2026-12-06** (1 day from now)
+- **7370** signals issued so far across **220** daily scans
+- **1788** signals waiting for their markets to close
+- Earliest pending resolution: **2026-12-09** (3 days from now)
 
 Realized PnL, hit rate, and equity curve will populate this file
 as soon as the first market closes. Until then, see:
 
 - [`ALL_SIGNALS.md`](ALL_SIGNALS.md) — every signal logged so far
-- [`2026-12-05.json`](2026-12-05.json) — today's raw output (if today's scan ran)
+- [`2026-12-06.json`](2026-12-06.json) — today's raw output (if today's scan ran)
 
 Backtest expectation (from `docs/LLM_RUN.md`): **+259% CAGR / +11.25%/mo, hit rate 69%**.
 Live results will be compared after ≥50 resolved trades.
