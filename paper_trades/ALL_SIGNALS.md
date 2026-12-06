@@ -6125,3 +6125,33 @@ computed in `paper_trades/RESOLVED.md` after markets close.
 | 🔴 NO | event | 0.94→0.50 | -0.44 | 27d | low | 15.65% | [Will Nicolás Maduro be the leader of Venezuela end of 2026?](https://polymarket.com/event/venezuela-leader-end-of-2026) |
 | 🟢 YES | event | 0.06→0.50 | +0.44 | 27d | low | 15.63% | [Will Perplexity AI be acquired before 2027?](https://polymarket.com/event/which-companies-will-be-acquired-before-2027) |
 | 🟢 YES | deadline | 0.06→0.50 | +0.44 | 27d | low | 15.62% | [Ukraine signs peace deal with Russia by December 31, 2026?](https://polymarket.com/event/ukraine-signs-peace-deal-with-russia-before-2027) |
+
+## 2026-12-06  (40 signals, $0.000 cost)
+
+| side | qtype | mkt → LLM | edge | days | conf | size% | question |
+|---|---|---|---|---|---|---|---|
+| 🟢 YES | event | 0.02→0.50 | +0.48 | 26d | low | 15.87% | [Will Nebius Group be acquired before 2027?](https://polymarket.com/event/which-companies-will-be-acquired-before-2027) |
+| 🟢 YES | deadline | 0.02→0.50 | +0.48 | 26d | low | 15.87% | [Iran agrees to surrender enriched uranium stockpile by December 31, 2026?](https://polymarket.com/event/iran-agrees-to-surrender-enriched-uranium-stockpile-by) |
+| 🟢 YES | event | 0.02→0.50 | +0.48 | 26d | low | 15.87% | [Zelenskyy out as Ukraine president by end of 2026?](https://polymarket.com/event/zelenskyy-out-as-ukraine-president-before-2027) |
+| 🟢 YES | deadline | 0.02→0.50 | +0.48 | 26d | low | 15.87% | [Jeffrey Epstein foul play confirmed by December 31, 2026?](https://polymarket.com/event/jeffrey-epstein-foul-play-confirmed-in-2025) |
+| 🟢 YES | deadline | 0.02→0.50 | +0.48 | 26d | low | 15.86% | [US-Iran Final Nuclear Deal by December 31, 2026?](https://polymarket.com/event/us-iran-final-nuclear-deal-by-20260621201254412) |
+| 🟢 YES | event | 0.02→0.50 | +0.48 | 26d | low | 15.85% | [Clarity Act (H.R.3633) signed into law in 2026?](https://polymarket.com/event/clarity-act-signed-into-law-in-2026) |
+| 🟢 YES | event | 0.03→0.50 | +0.47 | 56d | low | 15.85% | [US recession by end of 2026?](https://polymarket.com/event/us-recession-by-end-of-2026) |
+| 🟢 YES | event | 0.03→0.50 | +0.47 | 29d | low | 15.85% | [Mitch McConnell steps down from Senate before his term ends?](https://polymarket.com/event/will-mitch-mcconnell-resign-from-the-senate-before-his-term-ends) |
+| 🟢 YES | deadline | 0.03→0.50 | +0.47 | 26d | low | 15.83% | [Cuban regime falls by December 31, 2026?](https://polymarket.com/event/cuban-regime-falls-in-2026) |
+| 🟢 YES | deadline | 0.03→0.50 | +0.47 | 26d | low | 15.82% | [Russia x Ukraine ceasefire by December 31, 2026?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by) |
+| 🔴 NO | event | 0.97→0.50 | -0.47 | 3d | low | 15.81% | [Will the Fed increase interest rates by 25 bps after the December 2026 meeting?](https://polymarket.com/event/fed-decision-in-december-20260729232808632) |
+| 🟢 YES | deadline | 0.03→0.50 | +0.47 | 26d | low | 15.8% | [Will NVIDIA be the largest company in the world by market cap on December 31?](https://polymarket.com/event/largest-company-end-of-december-2026) |
+| 🟢 YES | deadline | 0.03→0.50 | +0.47 | 26d | low | 15.8% | [Bab el-Mandeb Strait effectively closed by December 31?](https://polymarket.com/event/bab-el-mandeb-strait-effectively-closed-by) |
+| 🟢 YES | event | 0.03→0.50 | +0.47 | 26d | low | 15.79% | [Will the U.S. invade Cuba in 2026?](https://polymarket.com/event/will-the-us-invade-cuba-in-2026) |
+| 🔴 NO | event | 0.96→0.50 | -0.46 | 26d | low | 15.77% | [Will Mojtaba Khamenei be head of state in Iran end of 2026?](https://polymarket.com/event/iran-leader-end-of-2026) |
+| 🟢 YES | deadline | 0.04→0.50 | +0.46 | 26d | low | 15.77% | [Iran leadership change by December 31, 2026?](https://polymarket.com/event/iran-leadership-change-by) |
+| 🟢 YES | deadline | 0.04→0.50 | +0.46 | 26d | low | 15.75% | [Ukraine signs peace deal with Russia by December 31, 2026?](https://polymarket.com/event/ukraine-signs-peace-deal-with-russia-before-2027) |
+| 🔴 NO | deadline | 0.96→0.50 | -0.46 | 26d | low | 15.75% | [Will Apple be the largest company in the world by market cap on December 31?](https://polymarket.com/event/largest-company-end-of-december-2026) |
+| 🟢 YES | event | 0.05→0.50 | +0.45 | 26d | low | 15.7% | [Will Satoshi move any Bitcoin in 2026?](https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026) |
+| 🟢 YES | event | 0.05→0.50 | +0.45 | 26d | low | 15.68% | [Will Delcy Rodríguez be the leader of Venezuela end of 2026?](https://polymarket.com/event/venezuela-leader-end-of-2026) |
+| 🟢 YES | event | 0.05→0.50 | +0.45 | 26d | low | 15.67% | [Will the U.S. invade Iran before 2027?](https://polymarket.com/event/will-the-us-invade-iran-before-2027) |
+| 🟢 YES | deadline | 0.05→0.50 | +0.45 | 26d | low | 15.67% | [US strike on Cuba by December 31?](https://polymarket.com/event/us-strike-on-cuba-by) |
+| 🟢 YES | deadline | 0.05→0.50 | +0.45 | 26d | low | 15.66% | [Will Bitcoin dip to $15,000 by December 31, 2026?](https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027) |
+| 🟢 YES | deadline | 0.06→0.50 | +0.45 | 26d | low | 15.65% | [Russia x Ukraine ceasefire agreement by December 31, 2026?](https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by) |
+| 🔴 NO | event | 0.94→0.50 | -0.44 | 26d | low | 15.64% | [Will Nicolás Maduro be the leader of Venezuela end of 2026?](https://polymarket.com/event/venezuela-leader-end-of-2026) |
