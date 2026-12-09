@@ -44654,5 +44654,1021 @@
     "status": "unknown",
     "outcome": null,
     "question": "Will Kimi Antonelli be the 2026 F1 Drivers' Champion?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-10": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-10",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-10": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-10",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-11": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-11",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-11": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-11",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-12": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-12",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-12": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-12",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-13": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-13",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-13": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-13",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-14": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-14",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-14": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-14",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-15": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-15",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-15": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-15",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-16": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-16",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-16": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-16",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-17": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-17",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-17": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-17",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-18": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-18",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-18": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-18",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-19": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-19",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-19": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-19",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-20": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-20",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-20": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-20",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-21": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-21",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-21": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-21",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-22": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-22",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-22": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-22",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-23": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-23",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-23": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-23",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-24": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-24",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-24": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-24",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-25": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-25",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-25": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-25",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-26": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-26",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-26": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-26",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-10-27": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-10-27",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-27": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-27",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-27": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-27",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-10-28": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-10-28",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-28": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-28",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-28": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-28",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-29": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-29",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-29": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-29",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-30": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-30",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-30": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-30",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-10-31": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-10-31",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-10-31": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-10-31",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-10-31": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-10-31",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-01": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-01": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-02": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-02",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-02": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-02",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-03": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-03",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-03": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-03",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-04": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-04",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-04": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-04",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-05": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-05",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-05": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-05",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-06": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-06",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-06": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-06",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-07": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-07",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-07": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-07",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-08": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-08",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-08": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-08",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-09": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-09",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-09": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-09",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-10": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-10",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-10": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-10",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-10": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-10",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-11": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-11",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-11": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-11",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-11": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-11",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-12": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-12",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-12": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-12",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-13": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-13",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-13": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-13",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-14": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-14",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-14": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-14",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-14": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-14",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-15": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-15",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-15": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-15",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-15": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-15",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-16": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-16",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-16": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-16",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-16": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-16",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-17": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-17",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-17": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-17",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-17": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-17",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-18": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-18",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-18": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-18",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-18": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-18",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-19": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-19",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-19": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-19",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-19": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-19",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-20": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-20",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-20": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-20",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-21": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-21",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-21": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-21",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-22": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-22",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-22": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-22",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-22": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-22",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-24": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-24",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-24": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-24",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-24": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-24",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-25": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-25",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-25": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-25",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-25": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-25",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-11-26": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-11-26",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-26": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-26",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-26": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-26",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-27": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-27",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-27": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-27",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-28": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-28",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-28": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-28",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-11-29": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-11-29",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-11-29": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-11-29",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-12-01": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-12-01",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0::2026-12-01": {
+    "market_id": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+    "scan_date": "2026-12-01",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-12-01": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-12-01",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-12-02": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-12-02",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-12-02": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-12-02",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-12-03": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-12-03",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-12-03": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-12-03",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-12-04": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-12-04",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e::2026-12-05": {
+    "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+    "scan_date": "2026-12-05",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-12-05": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-12-05",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-12-06": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-12-06",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8::2026-12-08": {
+    "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+    "scan_date": "2026-12-08",
+    "end_date": "2026-12-09",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
   }
 }
