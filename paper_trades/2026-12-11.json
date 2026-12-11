@@ -1,0 +1,20 @@
+{
+  "scan_date": "2026-12-11",
+  "scan_iso_utc": "2026-12-11T06:59:45.929186+00:00",
+  "model": "claude-sonnet-4-6",
+  "n_open_scanned": 120,
+  "n_recommendations": 0,
+  "skipped": {
+    "no_price": 120,
+    "no_outcomes": 0,
+    "duplicates": 0,
+    "errors": 0
+  },
+  "llm_usage": {
+    "calls": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "recommendations": []
+}

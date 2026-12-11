@@ -6245,3 +6245,7 @@ computed in `paper_trades/RESOLVED.md` after markets close.
 | 🟢 YES | deadline | 0.07→0.50 | +0.43 | 22d | low | 15.58% | [Pete Hegseth out as Secretary of Defense by December 31?](https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31) |
 | 🟢 YES | event | 0.07→0.50 | +0.43 | 22d | low | 15.58% | [Will Delcy Rodríguez be the leader of Venezuela end of 2026?](https://polymarket.com/event/venezuela-leader-end-of-2026) |
 | 🟢 YES | deadline | 0.07→0.50 | +0.43 | 22d | low | 15.57% | [Russia military action against an EU country by December 31, 2026?](https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt) |
+
+## 2026-12-11  (0 signals, $0.000 cost)
+
+_No signals at edge ≥ 0.10 today._
