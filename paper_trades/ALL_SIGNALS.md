@@ -6249,3 +6249,7 @@ computed in `paper_trades/RESOLVED.md` after markets close.
 ## 2026-12-11  (0 signals, $0.000 cost)
 
 _No signals at edge ≥ 0.10 today._
+
+## 2026-12-12  (0 signals, $0.000 cost)
+
+_No signals at edge ≥ 0.10 today._
