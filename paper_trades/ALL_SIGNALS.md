@@ -6273,3 +6273,7 @@ _No signals at edge ≥ 0.10 today._
 ## 2026-12-17  (0 signals, $0.000 cost)
 
 _No signals at edge ≥ 0.10 today._
+
+## 2026-12-18  (0 signals, $0.000 cost)
+
+_No signals at edge ≥ 0.10 today._
