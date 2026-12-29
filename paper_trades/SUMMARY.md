@@ -5,7 +5,7 @@
 
 ## No resolved trades yet
 
-- **7478** signals issued so far across **241** daily scans
+- **7478** signals issued so far across **242** daily scans
 - **1727** signals waiting for their markets to close
 - Earliest pending resolution: **2026-12-31** (2 days from now)
 
