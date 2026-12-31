@@ -46006,5 +46006,517 @@
     "status": "unknown",
     "outcome": null,
     "question": "Another Fed rate hike in 2026?"
+  },
+  "0x75546dcfa25f2cdd0edb5730ed2dc6f4b03940c2b1cb27eaefba47bfe434345d::2026-11-01": {
+    "market_id": "0x75546dcfa25f2cdd0edb5730ed2dc6f4b03940c2b1cb27eaefba47bfe434345d",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Gold (GC) hit (HIGH) $6,000 by end of December?"
+  },
+  "0xe6eb21883f57c3047cf7be1d7cff4554fbb82067e374bd07c53242170f57851f::2026-11-01": {
+    "market_id": "0xe6eb21883f57c3047cf7be1d7cff4554fbb82067e374bd07c53242170f57851f",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Reza Pahlavi be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-01": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x6397f084bcee3390e92b0a4f8d0f1fa23ddabad1668c4a6783f5643564f646d6::2026-11-01": {
+    "market_id": "0x6397f084bcee3390e92b0a4f8d0f1fa23ddabad1668c4a6783f5643564f646d6",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will there be no Head of State in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-01": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-01": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa090ae1a88ca96bcae7523a65a96425ed53616709be75cb69a0df144f718931e::2026-11-01": {
+    "market_id": "0xa090ae1a88ca96bcae7523a65a96425ed53616709be75cb69a0df144f718931e",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Nothing Ever Happens: 2026"
+  },
+  "0x9db8905bffc0df478b336591504245614c631976329df65efd7609f32167a693::2026-11-01": {
+    "market_id": "0x9db8905bffc0df478b336591504245614c631976329df65efd7609f32167a693",
+    "scan_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will 1 Fed rate hike happen in 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-02": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-02",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-02": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-02",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-03": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-03",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-03": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-03",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-04": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-04",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-04": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-04",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-05": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-05",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-05": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-05",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-06": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-06",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-06": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-06",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-07": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-07",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-07": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-07",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-08": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-08",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-09": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-09",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-09": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-09",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-10": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-10",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-10": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-10",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-11": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-11",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-12": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-12",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-12": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-12",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-12": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-12",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6::2026-11-13": {
+    "market_id": "0xa1b6ebba4e86fe9bfb2c206dba71be111d2e1047d7b74125eb223c1b3da7ebd6",
+    "scan_date": "2026-11-13",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Alireza Arafi be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-13": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-13",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-13": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-13",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-14": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-14",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-14": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-14",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-15": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-15",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-15": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-15",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-16": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-16",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-16": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-16",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-17": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-17",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-17": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-17",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-18": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-18",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-18": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-18",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-19": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-19",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-19": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-19",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-20": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-20",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-20": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-20",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-21": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-21",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-21": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-21",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-22": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-22",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-22": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-22",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-24": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-24",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-24": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-24",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-25": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-25",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-25": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-25",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-26": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-26",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-26": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-26",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-27": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-27",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-27": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-27",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-28": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-28",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-28": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-28",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-11-29": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-11-29",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-11-29": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-11-29",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb::2026-12-01": {
+    "market_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "scan_date": "2026-12-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
+  },
+  "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f::2026-12-01": {
+    "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+    "scan_date": "2026-12-01",
+    "end_date": "2026-12-31",
+    "status": "unknown",
+    "outcome": null,
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?"
   }
 }
